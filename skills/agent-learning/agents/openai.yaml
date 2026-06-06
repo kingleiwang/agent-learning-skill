@@ -1,0 +1,3 @@
+display_name: Agent 学习助手
+short_description: 基于 Datawhale Agent-Learning-Hub 辅助学习 AI Agent。
+default_prompt: 帮我基于 Datawhale Agent-Learning-Hub 学习 AI Agent，请先读取最新路线，再用中文给我一个适合新手的学习计划。
